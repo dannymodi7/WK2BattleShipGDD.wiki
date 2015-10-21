@@ -4,7 +4,7 @@ Table of Contents:
 
 1. Team and Title Details.
 
-2. Overview of the Gameplay.
+2. [Overview of the Gameplay](https://github.com/dannymodi7/WK2BattleShipGDD/wiki/Overview-of-the-Gameplay)
 
 3. Game Screens and Flow.
 
