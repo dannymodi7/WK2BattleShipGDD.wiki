@@ -10,4 +10,4 @@ Table of Contents:
 
 4. [Gameplay](https://github.com/dannymodi7/WK2BattleShipGDD/wiki/Gameplay)
 
-5. Assets.
+5. [Assets](https://github.com/dannymodi7/WK2BattleShipGDD/wiki/Assets)
