@@ -13,3 +13,4 @@ Sounds:
 - BattleShipMiss
 - BattleShipMoveShip
 - BattleShipDestroyed
+- BattleShipBackgroundMusic
