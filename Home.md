@@ -8,6 +8,6 @@ Table of Contents:
 
 3. Game Screens and Flow.
 
-4. Gameplay. [GitHub}(
+4. Gameplay. [GitHub}(https://github.com/dannymodi7/WK2BattleShipGDD/wiki/Gameplay)
 
 5. Assets.
