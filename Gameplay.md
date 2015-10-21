@@ -14,6 +14,8 @@
 - The tile will change to red if an enemy ship is hit
 - The tile will change to white if nothing is hit
 - If the player hits an enemy ship the player gets another turn to click a tile
+- The player must destroy all enemy ships to win
+- If the player loses all of their own ships then the player loses
 
 **Ships**
 
