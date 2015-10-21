@@ -8,13 +8,18 @@
 
 **In-Game**
 
-
+- The player must destroy all enemy ships
+- The player must click on one tile each turn
+- Once a tile has been clicked on it cannot be clicked again
+- The tile will change to red if an enemy ship is hit
+- The tile will change to white if nothing is hit
+- If the player hits an enemy ship the player gets another turn to click a tile
 
 **Ships**
 
-- Submarine (1 square)
-- Frigate (2 squares)
-- Destroyer (3 squares)
-- Cruiser (4 squares)
-- Battleship (5 squares)
-- Carrier (8 squares)
+- Submarine (1 tiles)
+- Frigate (2 tiles)
+- Destroyer (3 tiles)
+- Cruiser (4 tiles)
+- Battleship (5 tiles)
+- Carrier (8 tiles)
