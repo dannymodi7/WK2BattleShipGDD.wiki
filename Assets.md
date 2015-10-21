@@ -8,7 +8,7 @@ Images:
 - Battleship_background
 
 Sounds:
--BattleShipHit
--BattleShipMiss
--BattleShipMoveShip
--
+- BattleShipHit
+- BattleShipMiss
+- BattleShipMoveShip
+- BattleShipDestroyed
