@@ -6,7 +6,7 @@ Table of Contents:
 
 2. [Overview of the Gameplay](https://github.com/dannymodi7/WK2BattleShipGDD/wiki/Overview-of-the-Gameplay)
 
-3. Game Screens and Flow.
+3. [Game Screens and Flow](https://github.com/dannymodi7/WK2BattleShipGDD/wiki/Game-screens-and-flow)
 
 4. [Gameplay](https://github.com/dannymodi7/WK2BattleShipGDD/wiki/Gameplay)
 
