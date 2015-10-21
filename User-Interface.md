@@ -23,8 +23,9 @@
 **Actual Game Screen**
 - Ocean grid 
 - Player's ships on the grid
-- Sound: ShipHit
-- Sound: Player
+- Sound: BattleShipHit when the player hits an enemy ship
+- Sound: BattleShipMiss when the player misses an enemy ship
+
 - Playing: Battleship Background Music
 
 
