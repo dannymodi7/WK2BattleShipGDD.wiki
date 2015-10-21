@@ -8,6 +8,6 @@ Table of Contents:
 
 3. Game Screens and Flow.
 
-4. Gameplay.
+4. Gameplay. [GitHub}(
 
 5. Assets.
