@@ -12,4 +12,4 @@ Table of Contents:
 
 5. [Assets](https://github.com/dannymodi7/WK2BattleShipGDD/wiki/Assets)
 
-6. 
+6. [User Interface](https://github.com/dannymodi7/WK2BattleShipGDD/wiki/User-Interface)
